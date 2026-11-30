@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "method": "Silence score, 0 to 100: 40% how big the need is (OCHA FTS requirements), 30% how much of it is unfunded (OCHA FTS), 30% how little the news covers it (GDELT, 7 days). Each part is ranked against every other crisis on the board. If a figure could not be loaded for a crisis, the score uses the parts we do have.",
-  "spotlight": "MMR",
+  "spotlight": "HTI",
   "debug": {
     "skippedRegional": [
       "Sudan Emergency: Regional Refugee Response Plan 2026",
@@ -10,30 +10,30 @@
       "Syrian Arab Republic Regional Refugee and Resilience Plan (3RP) 2026"
     ],
     "gdeltErrors": [
+      "CMR: fetch failed",
       "BFA: 429 https://api.gdeltproject.org/api/v2/doc/doc?query=%22Bur",
-      "TCD: 429 https://api.gdeltproject.org/api/v2/doc/doc?query=%22Cha",
-      "COL: fetch failed",
-      "HTI: 429 https://api.gdeltproject.org/api/v2/doc/doc?query=%22Hai",
-      "MMR: fetch failed",
-      "AFG: 429 https://api.gdeltproject.org/api/v2/doc/doc?query=%22Afg"
+      "COL: 429 https://api.gdeltproject.org/api/v2/doc/doc?query=%22Col",
+      "TCD: fetch failed",
+      "AFG: 429 https://api.gdeltproject.org/api/v2/doc/doc?query=%22Afg",
+      "MMR: fetch failed"
     ],
     "links": {
       "https://donate.unhcr.org/africa/en/product/91 [sahel]": "ok fetch 403, then real browser 200",
-      "https://donate.unhcr.org/int/en/syria-emergency [syria|syrian|syrians]": "ok fetch 403, then real browser 200",
       "https://donate.unhcr.org/afghanistan [afghanistan|afghan|afghans]": "ok fetch 403, then real browser 200",
       "https://donate.unhcr.org/south-sudan [south sudan]": "ok fetch 403, then real browser 200",
       "https://donate.unhcr.org/int/en/democratic-republic-congo-emergency [congo]": "ok fetch 403, then real browser 200",
+      "https://donate.unhcr.org/int/en/syria-emergency [syria|syrian|syrians]": "ok fetch 403, then real browser 200",
       "https://donate.unhcr.org/Sudan [chad]": "ok fetch 403, then real browser 200",
-      "https://crisisrelief.un.org/donate": "ok fetch 200",
       "https://donate.unhcr.org/int/en/yemen-emergency [yemen|yemeni|yemenis]": "ok fetch 403, then real browser 200",
+      "https://crisisrelief.un.org/donate": "ok fetch 200",
       "https://www.wfp.org/support-us/stories/somalia-hunger-appeal [somalia|somali]": "ok fetch 200",
       "https://donate.unhcr.org/Sudan [sudan]": "ok fetch 403, then real browser 200",
-      "https://donate.unhcr.org/myanmar [myanmar]": "ok fetch 403, then real browser 200",
       "https://www.wfp.org/support-us/stories/haiti [haiti|haitian]": "ok fetch 200",
       "https://donate.unhcr.org/int/en/mozambique-emergency [mozambique|mozambican]": "ok fetch 403, then real browser 200",
+      "https://donate.unhcr.org/myanmar [myanmar]": "ok fetch 403, then real browser 200",
       "https://donate.unhcr.org/int/en/venezuela-emergency [venezuela|venezuelan|venezuelans]": "ok fetch 403, then real browser 200",
-      "https://donate.unhcr.org/int/en/rohingya-emergency [bangladesh]": "ok fetch 403, then real browser 200",
       "https://donate.unhcr.org/int/en/ukraine-emergency [ukraine|ukrainian|ukrainians]": "ok fetch 403, then real browser 200",
+      "https://donate.unhcr.org/int/en/rohingya-emergency [bangladesh]": "ok fetch 403, then real browser 200",
       "https://donate.unhcr.org/int/en/lebanon-emergency [lebanon|lebanese]": "ok fetch 403, then real browser 200"
     }
   },
@@ -105,6 +105,10 @@
     {
       "date": "2026-11-29",
       "iso3": "MMR"
+    },
+    {
+      "date": "2026-11-30",
+      "iso3": "HTI"
     }
   ],
   "crises": [
@@ -118,87 +122,25 @@
       "need": {
         "value": "$0.66 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "73% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "20 mentions",
-        "n": 20,
+        "value": "23 mentions",
+        "n": 23,
         "source": "GDELT",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give to UNHCR's Sahel emergency appeal",
         "url": "https://donate.unhcr.org/africa/en/product/91",
         "note": "UNHCR's appeal for the central Sahel, which includes Burkina Faso. Your gift goes to shelter, relief items and protection for families forced from their homes. It is a regional appeal. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
-      }
-    },
-    {
-      "no": 3,
-      "iso3": "SYR",
-      "country": "Syrian Arab Republic",
-      "title": "Syria",
-      "text": "",
-      "score": 72,
-      "need": {
-        "value": "$2.92 billion asked",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "gap": {
-        "value": "65% unfunded",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "media": {
-        "value": "149 mentions",
-        "n": 149,
-        "source": "GDELT",
-        "date": "2026-11-27"
-      },
-      "complete": true,
-      "action": {
-        "label": "Give to UNHCR's Syria appeal",
-        "url": "https://donate.unhcr.org/int/en/syria-emergency",
-        "note": "The UN Refugee Agency, working in Syria. Your gift goes to shelter, relief items and protection for families forced from their homes. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
-      }
-    },
-    {
-      "no": 18,
-      "iso3": "NER",
-      "country": "Niger",
-      "title": "Niger",
-      "text": "",
-      "score": 71,
-      "need": {
-        "value": "$0.68 billion asked",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "gap": {
-        "value": "80% unfunded",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "media": {
-        "value": "43 mentions",
-        "n": 43,
-        "source": "GDELT",
-        "date": "2026-11-29"
-      },
-      "complete": true,
-      "action": {
-        "label": "Give to UNHCR's Sahel emergency appeal",
-        "url": "https://donate.unhcr.org/africa/en/product/91",
-        "note": "UNHCR's appeal for the central Sahel, which includes Niger. Your gift goes to shelter, relief items and protection for families forced from their homes. It is a regional appeal. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -207,16 +149,16 @@
       "country": "Afghanistan",
       "title": "Afghanistan",
       "text": "",
-      "score": 70,
+      "score": 72,
       "need": {
         "value": "$1.71 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "66% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
         "value": "118 mentions",
@@ -229,7 +171,7 @@
         "label": "Give to UNHCR's Afghanistan appeal",
         "url": "https://donate.unhcr.org/afghanistan",
         "note": "The UN Refugee Agency, working in Afghanistan. Your gift goes to shelter, relief items and protection for families forced from their homes. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -238,16 +180,16 @@
       "country": "South Sudan",
       "title": "South Sudan",
       "text": "",
-      "score": 70,
+      "score": 72,
       "need": {
         "value": "$1.46 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "59% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
         "value": "46 mentions",
@@ -260,7 +202,7 @@
         "label": "Give to UNHCR's South Sudan appeal",
         "url": "https://donate.unhcr.org/south-sudan",
         "note": "The UN Refugee Agency, with teams inside South Sudan and in the countries next door. Your gift goes to shelter, emergency supplies and protection for people forced from their homes. It covers displaced families, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -269,16 +211,16 @@
       "country": "Democratic Republic of the Congo",
       "title": "DR Congo",
       "text": "",
-      "score": 68,
+      "score": 70,
       "need": {
         "value": "$2.13 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "47% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
         "value": "22 mentions",
@@ -291,7 +233,69 @@
         "label": "Give to UNHCR's DR Congo emergency",
         "url": "https://donate.unhcr.org/int/en/democratic-republic-congo-emergency",
         "note": "The UN Refugee Agency, working inside DR Congo and across its borders. The current appeal covers families uprooted by the fighting in the east and the Ebola outbreak there. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
+      }
+    },
+    {
+      "no": 18,
+      "iso3": "NER",
+      "country": "Niger",
+      "title": "Niger",
+      "text": "",
+      "score": 70,
+      "need": {
+        "value": "$0.68 billion asked",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "gap": {
+        "value": "80% unfunded",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "media": {
+        "value": "50 mentions",
+        "n": 50,
+        "source": "GDELT",
+        "date": "2026-11-30"
+      },
+      "complete": true,
+      "action": {
+        "label": "Give to UNHCR's Sahel emergency appeal",
+        "url": "https://donate.unhcr.org/africa/en/product/91",
+        "note": "UNHCR's appeal for the central Sahel, which includes Niger. Your gift goes to shelter, relief items and protection for families forced from their homes. It is a regional appeal. It covers displaced people, not every need in the country.",
+        "verified": "2026-11-30"
+      }
+    },
+    {
+      "no": 3,
+      "iso3": "SYR",
+      "country": "Syrian Arab Republic",
+      "title": "Syria",
+      "text": "",
+      "score": 69,
+      "need": {
+        "value": "$2.92 billion asked",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "gap": {
+        "value": "65% unfunded",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "media": {
+        "value": "325 mentions",
+        "n": 325,
+        "source": "GDELT",
+        "date": "2026-11-30"
+      },
+      "complete": true,
+      "action": {
+        "label": "Give to UNHCR's Syria appeal",
+        "url": "https://donate.unhcr.org/int/en/syria-emergency",
+        "note": "The UN Refugee Agency, working in Syria. Your gift goes to shelter, relief items and protection for families forced from their homes. It covers displaced people, not every need in the country.",
+        "verified": "2026-11-30"
       }
     },
     {
@@ -300,16 +304,16 @@
       "country": "Chad",
       "title": "Chad",
       "text": "",
-      "score": 66,
+      "score": 67,
       "need": {
         "value": "$0.99 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "54% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": null,
       "complete": false,
@@ -317,38 +321,7 @@
         "label": "Give to UNHCR's Sudan emergency",
         "url": "https://donate.unhcr.org/Sudan",
         "note": "The UN Refugee Agency's Sudan emergency appeal, which also supports the Sudanese refugees who crossed into Chad. Your gift goes to shelter, relief items and protection. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
-      }
-    },
-    {
-      "no": 2,
-      "iso3": "PSE",
-      "country": "Occupied Palestinian Territory",
-      "title": "Palestine",
-      "text": "",
-      "score": 64,
-      "need": {
-        "value": "$4.06 billion asked",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "gap": {
-        "value": "65% unfunded",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "media": {
-        "value": "974 mentions",
-        "n": 974,
-        "source": "GDELT",
-        "date": "2026-11-29"
-      },
-      "complete": true,
-      "action": {
-        "label": "Give through UN Crisis Relief",
-        "url": "https://crisisrelief.un.org/donate",
-        "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -357,16 +330,16 @@
       "country": "Yemen",
       "title": "Yemen",
       "text": "",
-      "score": 64,
+      "score": 66,
       "need": {
         "value": "$2.16 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "77% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
         "value": "420 mentions",
@@ -379,7 +352,38 @@
         "label": "Give to UNHCR's Yemen appeal",
         "url": "https://donate.unhcr.org/int/en/yemen-emergency",
         "note": "The UN Refugee Agency, working in Yemen. Your gift goes to shelter, relief items and protection for families forced from their homes. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
+      }
+    },
+    {
+      "no": 2,
+      "iso3": "PSE",
+      "country": "Occupied Palestinian Territory",
+      "title": "Palestine",
+      "text": "",
+      "score": 64,
+      "need": {
+        "value": "$4.06 billion asked",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "gap": {
+        "value": "65% unfunded",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "media": {
+        "value": "1,382 mentions",
+        "n": 1382,
+        "source": "GDELT",
+        "date": "2026-11-30"
+      },
+      "complete": true,
+      "action": {
+        "label": "Give through UN Crisis Relief",
+        "url": "https://crisisrelief.un.org/donate",
+        "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
+        "verified": "2026-11-30"
       }
     },
     {
@@ -388,29 +392,29 @@
       "country": "Somalia",
       "title": "Somalia",
       "text": "",
-      "score": 63,
+      "score": 64,
       "need": {
         "value": "$0.85 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "64% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "101 mentions",
-        "n": 101,
+        "value": "108 mentions",
+        "n": 108,
         "source": "GDELT",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give to WFP's Somalia hunger appeal",
         "url": "https://www.wfp.org/support-us/stories/somalia-hunger-appeal",
         "note": "The UN World Food Programme, the world's largest humanitarian agency, delivering emergency food, cash and nutrition support in Somalia. Your gift goes to food for families facing hunger. It covers hunger relief, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -419,60 +423,29 @@
       "country": "Uganda",
       "title": "Uganda",
       "text": "",
-      "score": 63,
+      "score": 61,
       "need": {
         "value": "$0.83 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "58% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "44 mentions",
-        "n": 44,
+        "value": "79 mentions",
+        "n": 79,
         "source": "GDELT",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give through UN Crisis Relief",
         "url": "https://crisisrelief.un.org/donate",
         "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
-      }
-    },
-    {
-      "no": 34,
-      "iso3": "HND",
-      "country": "Honduras",
-      "title": "Honduras",
-      "text": "",
-      "score": 60,
-      "need": {
-        "value": "$0.04 billion asked",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "gap": {
-        "value": "96% unfunded",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "media": {
-        "value": "14 mentions",
-        "n": 14,
-        "source": "GDELT",
-        "date": "2026-11-27"
-      },
-      "complete": true,
-      "action": {
-        "label": "Give through UN Crisis Relief",
-        "url": "https://crisisrelief.un.org/donate",
-        "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -485,12 +458,12 @@
       "need": {
         "value": "$0.58 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "70% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": null,
       "complete": false,
@@ -498,7 +471,7 @@
         "label": "Give to UNHCR's Sahel emergency appeal",
         "url": "https://donate.unhcr.org/africa/en/product/91",
         "note": "UNHCR's appeal for the central Sahel, which includes Mali. Your gift goes to shelter, relief items and protection for families forced from their homes. It is a regional appeal. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -507,60 +480,29 @@
       "country": "Sudan",
       "title": "Sudan",
       "text": "In El Fasher, a city in North Darfur, civilians were cut off from food, water and medical care during a long siege by the Rapid Support Forces. The city fell in late October 2025. The war across Sudan is still going.",
-      "score": 58,
+      "score": 59,
       "need": {
         "value": "$2.87 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "49% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "237 mentions",
-        "n": 237,
+        "value": "280 mentions",
+        "n": 280,
         "source": "GDELT",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give to UNHCR's Sudan emergency",
         "url": "https://donate.unhcr.org/Sudan",
         "note": "The UN Refugee Agency, working inside Sudan and in the countries next door. Your gift goes to shelter, water and protection for families forced to flee the war. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
-      }
-    },
-    {
-      "no": 12,
-      "iso3": "MMR",
-      "country": "Myanmar",
-      "title": "Myanmar",
-      "text": "",
-      "score": 57,
-      "need": {
-        "value": "$0.89 billion asked",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "gap": {
-        "value": "48% unfunded",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "media": {
-        "value": "64 mentions",
-        "n": 64,
-        "source": "GDELT",
-        "date": "2026-11-28"
-      },
-      "complete": true,
-      "action": {
-        "label": "Give to UNHCR's Myanmar appeal",
-        "url": "https://donate.unhcr.org/myanmar",
-        "note": "The UN Refugee Agency, working in Myanmar. Your gift goes to shelter, relief items and protection for families forced from their homes. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -569,16 +511,16 @@
       "country": "Cameroon",
       "title": "Cameroon",
       "text": "",
-      "score": 56,
+      "score": 58,
       "need": {
         "value": "$0.32 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "60% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
         "value": "24 mentions",
@@ -591,7 +533,7 @@
         "label": "Give through UN Crisis Relief",
         "url": "https://crisisrelief.un.org/donate",
         "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -600,29 +542,29 @@
       "country": "Haiti",
       "title": "Haiti",
       "text": "",
-      "score": 56,
+      "score": 57,
       "need": {
         "value": "$0.88 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "47% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "47 mentions",
-        "n": 47,
+        "value": "70 mentions",
+        "n": 70,
         "source": "GDELT",
-        "date": "2026-11-28"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give to WFP's Haiti hunger appeal",
         "url": "https://www.wfp.org/support-us/stories/haiti",
         "note": "The UN World Food Programme, the world's largest humanitarian agency, delivering food aid and cash support in Haiti, where gangs and displacement are driving hunger. Your gift goes to food for families facing hunger. It covers hunger relief, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -635,25 +577,87 @@
       "need": {
         "value": "$0.53 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "56% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "24 mentions",
-        "n": 24,
+        "value": "26 mentions",
+        "n": 26,
         "source": "GDELT",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give to UNHCR's Mozambique appeal",
         "url": "https://donate.unhcr.org/int/en/mozambique-emergency",
         "note": "The UN Refugee Agency, working in Mozambique. Your gift goes to shelter, relief items and protection for families forced from their homes. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
+      }
+    },
+    {
+      "no": 34,
+      "iso3": "HND",
+      "country": "Honduras",
+      "title": "Honduras",
+      "text": "",
+      "score": 55,
+      "need": {
+        "value": "$0.04 billion asked",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "gap": {
+        "value": "96% unfunded",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "media": {
+        "value": "26 mentions",
+        "n": 26,
+        "source": "GDELT",
+        "date": "2026-11-30"
+      },
+      "complete": true,
+      "action": {
+        "label": "Give through UN Crisis Relief",
+        "url": "https://crisisrelief.un.org/donate",
+        "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
+        "verified": "2026-11-30"
+      }
+    },
+    {
+      "no": 12,
+      "iso3": "MMR",
+      "country": "Myanmar",
+      "title": "Myanmar",
+      "text": "",
+      "score": 54,
+      "need": {
+        "value": "$0.89 billion asked",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "gap": {
+        "value": "48% unfunded",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "media": {
+        "value": "134 mentions",
+        "n": 134,
+        "source": "GDELT",
+        "date": "2026-11-30"
+      },
+      "complete": true,
+      "action": {
+        "label": "Give to UNHCR's Myanmar appeal",
+        "url": "https://donate.unhcr.org/myanmar",
+        "note": "The UN Refugee Agency, working in Myanmar. Your gift goes to shelter, relief items and protection for families forced from their homes. It covers displaced people, not every need in the country.",
+        "verified": "2026-11-30"
       }
     },
     {
@@ -662,29 +666,29 @@
       "country": "Venezuela, Bolivarian Republic of",
       "title": "Venezuela",
       "text": "",
-      "score": 51,
+      "score": 50,
       "need": {
         "value": "$0.93 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "49% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "188 mentions",
-        "n": 188,
+        "value": "287 mentions",
+        "n": 287,
         "source": "GDELT",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give to UNHCR's Venezuela appeal",
         "url": "https://donate.unhcr.org/int/en/venezuela-emergency",
         "note": "The UN Refugee Agency, working in Venezuela. Your gift goes to shelter, relief items and protection for families forced from their homes. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -697,12 +701,12 @@
       "need": {
         "value": "$0.26 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "41% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
         "value": "4 mentions",
@@ -715,38 +719,7 @@
         "label": "Give through UN Crisis Relief",
         "url": "https://crisisrelief.un.org/donate",
         "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
-      }
-    },
-    {
-      "no": 17,
-      "iso3": "BGD",
-      "country": "Bangladesh",
-      "title": "Bangladesh",
-      "text": "",
-      "score": 42,
-      "need": {
-        "value": "$0.71 billion asked",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "gap": {
-        "value": "28% unfunded",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "media": {
-        "value": "115 mentions",
-        "n": 115,
-        "source": "GDELT",
-        "date": "2026-11-28"
-      },
-      "complete": true,
-      "action": {
-        "label": "Give to UNHCR's Bangladesh appeal",
-        "url": "https://donate.unhcr.org/int/en/rohingya-emergency",
-        "note": "The UN Refugee Agency, supporting Rohingya refugees in Bangladesh. Your gift goes to shelter, relief items and protection for families who fled Myanmar. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -755,16 +728,16 @@
       "country": "Colombia",
       "title": "Colombia",
       "text": "",
-      "score": 39,
+      "score": 42,
       "need": {
         "value": "$0.62 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "51% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
         "value": "240 mentions",
@@ -777,7 +750,7 @@
         "label": "Give through UN Crisis Relief",
         "url": "https://crisisrelief.un.org/donate",
         "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -790,25 +763,56 @@
       "need": {
         "value": "$2.30 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "22% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "2,243 mentions",
-        "n": 2243,
+        "value": "3,318 mentions",
+        "n": 3318,
         "source": "GDELT",
-        "date": "2026-11-28"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give to UNHCR's Ukraine appeal",
         "url": "https://donate.unhcr.org/int/en/ukraine-emergency",
         "note": "The UN Refugee Agency, working in Ukraine. Your gift goes to shelter, relief items and protection for families forced from their homes. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
+      }
+    },
+    {
+      "no": 17,
+      "iso3": "BGD",
+      "country": "Bangladesh",
+      "title": "Bangladesh",
+      "text": "",
+      "score": 39,
+      "need": {
+        "value": "$0.71 billion asked",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "gap": {
+        "value": "28% unfunded",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "media": {
+        "value": "202 mentions",
+        "n": 202,
+        "source": "GDELT",
+        "date": "2026-11-30"
+      },
+      "complete": true,
+      "action": {
+        "label": "Give to UNHCR's Bangladesh appeal",
+        "url": "https://donate.unhcr.org/int/en/rohingya-emergency",
+        "note": "The UN Refugee Agency, supporting Rohingya refugees in Bangladesh. Your gift goes to shelter, relief items and protection for families who fled Myanmar. It covers displaced people, not every need in the country.",
+        "verified": "2026-11-30"
       }
     },
     {
@@ -821,25 +825,25 @@
       "need": {
         "value": "$0.06 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "91% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "392 mentions",
-        "n": 392,
+        "value": "439 mentions",
+        "n": 439,
         "source": "GDELT",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give through UN Crisis Relief",
         "url": "https://crisisrelief.un.org/donate",
         "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -848,29 +852,29 @@
       "country": "Madagascar",
       "title": "Madagascar",
       "text": "",
-      "score": 36,
+      "score": 37,
       "need": {
         "value": "$0.07 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "6% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "15 mentions",
-        "n": 15,
+        "value": "17 mentions",
+        "n": 17,
         "source": "GDELT",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give through UN Crisis Relief",
         "url": "https://crisisrelief.un.org/donate",
         "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -883,25 +887,25 @@
       "need": {
         "value": "$0.64 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "46% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "255 mentions",
-        "n": 255,
+        "value": "348 mentions",
+        "n": 348,
         "source": "GDELT",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give to UNHCR's Lebanon appeal",
         "url": "https://donate.unhcr.org/int/en/lebanon-emergency",
         "note": "The UN Refugee Agency, working in Lebanon. Your gift goes to shelter, relief items and protection for families forced from their homes. It covers displaced people, not every need in the country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -910,60 +914,29 @@
       "country": "Nigeria",
       "title": "Nigeria",
       "text": "",
-      "score": 29,
+      "score": 28,
       "need": {
         "value": "$0.52 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "27% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "134 mentions",
-        "n": 134,
+        "value": "205 mentions",
+        "n": 205,
         "source": "GDELT",
-        "date": "2026-11-28"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give through UN Crisis Relief",
         "url": "https://crisisrelief.un.org/donate",
         "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
-      }
-    },
-    {
-      "no": 35,
-      "iso3": "PAK",
-      "country": "Pakistan",
-      "title": "Pakistan",
-      "text": "",
-      "score": 27,
-      "need": {
-        "value": "$0.06 billion asked",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "gap": {
-        "value": "54% unfunded",
-        "source": "OCHA FTS",
-        "date": "2026-11-29"
-      },
-      "media": {
-        "value": "373 mentions",
-        "n": 373,
-        "source": "GDELT",
-        "date": "2026-11-29"
-      },
-      "complete": true,
-      "action": {
-        "label": "Give through UN Crisis Relief",
-        "url": "https://crisisrelief.un.org/donate",
-        "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -976,12 +949,12 @@
       "need": {
         "value": "$0.08 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "47% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": null,
       "complete": false,
@@ -989,7 +962,7 @@
         "label": "Give through UN Crisis Relief",
         "url": "https://crisisrelief.un.org/donate",
         "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -1002,12 +975,12 @@
       "need": {
         "value": "$0.08 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "44% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": null,
       "complete": false,
@@ -1015,7 +988,38 @@
         "label": "Give through UN Crisis Relief",
         "url": "https://crisisrelief.un.org/donate",
         "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
+      }
+    },
+    {
+      "no": 35,
+      "iso3": "PAK",
+      "country": "Pakistan",
+      "title": "Pakistan",
+      "text": "",
+      "score": 24,
+      "need": {
+        "value": "$0.06 billion asked",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "gap": {
+        "value": "54% unfunded",
+        "source": "OCHA FTS",
+        "date": "2026-11-30"
+      },
+      "media": {
+        "value": "507 mentions",
+        "n": 507,
+        "source": "GDELT",
+        "date": "2026-11-30"
+      },
+      "complete": true,
+      "action": {
+        "label": "Give through UN Crisis Relief",
+        "url": "https://crisisrelief.un.org/donate",
+        "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
+        "verified": "2026-11-30"
       }
     },
     {
@@ -1024,29 +1028,29 @@
       "country": "Nepal",
       "title": "Nepal",
       "text": "",
-      "score": 21,
+      "score": 23,
       "need": {
         "value": "$0.05 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "42% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
-        "value": "142 mentions",
-        "n": 142,
+        "value": "146 mentions",
+        "n": 146,
         "source": "GDELT",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "complete": true,
       "action": {
         "label": "Give through UN Crisis Relief",
         "url": "https://crisisrelief.un.org/donate",
         "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     },
     {
@@ -1055,16 +1059,16 @@
       "country": "Sri Lanka",
       "title": "Sri Lanka",
       "text": "",
-      "score": 16,
+      "score": 18,
       "need": {
         "value": "$0.04 billion asked",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "gap": {
         "value": "6% unfunded",
         "source": "OCHA FTS",
-        "date": "2026-11-29"
+        "date": "2026-11-30"
       },
       "media": {
         "value": "117 mentions",
@@ -1077,7 +1081,7 @@
         "label": "Give through UN Crisis Relief",
         "url": "https://crisisrelief.un.org/donate",
         "note": "Run by OCHA, the UN humanitarian office. Gifts go to its pooled funds, which pay local and international aid groups. It is not tied to one named country.",
-        "verified": "2026-11-29"
+        "verified": "2026-11-30"
       }
     }
   ]
